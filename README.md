@@ -1,6 +1,6 @@
 # Shah Hussain Raja
 
-**AI Software Engineer | LLM applications, RAG and voice agents | Python, .NET, Angular**
+**AI Software Engineer | LLM applications, RAG and voice agents | Python, .NET, Angular , React**
 
 I'm a full-stack AI engineer in Hamburg with over three years of professional experience building AI applications and the backend and web systems around them. I'm currently studying for a Master's in Natural Language Processing at the University of Trier.
 
