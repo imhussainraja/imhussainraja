@@ -4,9 +4,7 @@
 
 I'm a full-stack AI engineer in Hamburg with over three years of professional experience building AI applications and the backend and web systems around them. I'm currently studying for a Master's in Natural Language Processing at the University of Trier.
 
-**I'm looking for a working student (Werkstudent) position in AI or software engineering in Germany, 16 to 20 hours a week.**
-
-[LinkedIn](https://www.linkedin.com/in/shah-hussain-raja-b1bb3b254) | [Email](mailto:im.hussainraja@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/shah-hussain-raja) | [Email](mailto:im.hussainraja@gmail.com)
 
 ## Tech stack
 
