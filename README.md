@@ -1,23 +1,13 @@
-# Shah Hussain Raja
-
-**AI Software Engineer | LLM applications, RAG and voice agents | Python, .NET, Angular**
+<img src="assets/banner.svg" alt="Shah Hussain Raja, AI Software Engineer. LLM applications, RAG and voice agents. Python, .NET, Angular, React." width="100%">
 
 I'm a full-stack AI engineer in Hamburg with over three years of professional experience building AI applications and the backend and web systems around them. I'm currently studying for a Master's in Natural Language Processing at the University of Trier.
 
-**I'm looking for a working student (Werkstudent) position in AI or software engineering in Germany, 16 to 20 hours a week.**
-
-[LinkedIn](https://www.linkedin.com/in/shah-hussain-raja-b1bb3b254) | [Email](mailto:im.hussainraja@gmail.com)
+<a href="https://www.linkedin.com/in/shah-hussain-raja"><img src="assets/button-linkedin.svg" alt="LinkedIn" height="40"></a>
+<a href="mailto:im.hussainraja@gmail.com"><img src="assets/button-email.svg" alt="Email" height="40"></a>
 
 ## Tech stack
 
-| Area | Tools |
-|---|---|
-| Languages | Python, C#, JavaScript, TypeScript, SQL |
-| AI and LLMs | OpenAI API, LangChain, LangGraph, Microsoft Semantic Kernel, RAG, vector databases, LiveKit |
-| Backend | ASP.NET Core Web APIs, Node.js, Express, GraphQL |
-| Frontend and mobile | Angular, React, Next.js, Ionic, Electron |
-| Databases | PostgreSQL, Microsoft SQL Server, MySQL, MongoDB |
-| Cloud and DevOps | Docker, Git, Jenkins, Microsoft Azure, Kubernetes, OpenTelemetry |
+<img src="assets/tech-stack.svg" alt="Languages: Python, C#, JavaScript, TypeScript, SQL; AI and LLMs: OpenAI API, LangChain, LangGraph, Semantic Kernel, RAG, Vector databases, LiveKit; Backend: ASP.NET Core, Node.js, Express, GraphQL; Frontend, mobile: Angular, React, Next.js, Ionic, Electron; Databases: PostgreSQL, SQL Server, MySQL, MongoDB; Cloud, DevOps: Docker, Git, Jenkins, Azure, Kubernetes, OpenTelemetry" width="100%">
 
 ## Selected repositories
 
